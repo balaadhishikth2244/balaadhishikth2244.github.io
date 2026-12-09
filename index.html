@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gandla Bala Abhishikth | AI & ML Portfolio</title>
+  <title>Gandla Bala Abhishikth | AI &amp; ML Portfolio</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -12,6 +12,7 @@
       --muted: #94a3b8;
       --accent: #38bdf8;
     }
+    html { scroll-behavior: smooth; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem 1rem; }
     .container { max-width: 820px; margin: 0 auto; }
@@ -19,7 +20,7 @@
     h1 { font-size: 2rem; margin-bottom: 0.4rem; }
     .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
     .bio { color: var(--muted); max-width: 620px; margin: 0 auto 1.5rem; }
-    .links a { display: inline-block; margin: 0 0.5rem; padding: 0.5rem 1.1rem; border-radius: 8px; text-decoration: none; font-weight: 600; background: var(--accent); color: #0f172a; }
+    .links a { display: inline-block; margin: 0.25rem 0.4rem; padding: 0.5rem 1.1rem; border-radius: 8px; text-decoration: none; font-weight: 600; background: var(--accent); color: #0f172a; }
     .links a.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
     section { background: var(--card); padding: 1.75rem; border-radius: 16px; margin-bottom: 1.5rem; border: 1px solid #334155; }
     h2 { font-size: 1.25rem; margin-bottom: 1rem; color: var(--accent); border-bottom: 1px solid #334155; padding-bottom: 0.4rem; }
@@ -29,6 +30,9 @@
     .item:last-child { margin-bottom: 0; }
     .item h3 { font-size: 1.05rem; }
     .item p { color: var(--muted); font-size: 0.95rem; }
+    .contact-list { list-style: none; display: grid; gap: 0.65rem; }
+    .contact-list a { color: var(--accent); text-decoration: none; }
+    .contact-list a:hover { text-decoration: underline; }
     footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 2rem; }
   </style>
 </head>
@@ -43,7 +47,7 @@
       <div class="links">
         <a href="https://github.com/balaadhishikth2244" target="_blank">GitHub</a>
         <a href="https://www.linkedin.com/in/bala-abhishikth-9101243a0" target="_blank" class="secondary">LinkedIn</a>
-        <a href="mailto:balaadhishikth2244@gmail.com" class="secondary">Contact</a>
+        <a href="#contact" class="secondary">Contact</a>
       </div>
     </header>
 
@@ -81,6 +85,15 @@
         <h3>Aurora Higher Education and Research Academy (Aurora University)</h3>
         <p>B.Tech (Hons.) in Artificial Intelligence and Machine Learning • 2025 – 2029</p>
       </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:balaadhishikth2244@gmail.com">balaadhishikth2244@gmail.com</a></li>
+        <li><strong>Phone / WhatsApp:</strong> <a href="tel:+918374757018">+91 83747 57018</a></li>
+        <li><strong>Location:</strong> Telangana, India</li>
+      </ul>
     </section>
 
     <footer>
